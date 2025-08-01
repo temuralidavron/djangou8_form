@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container mt-5">
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <h3 class="card-title"><strong style="color:red">{{ product.title }}</strong>ni rostan ham o'chirmoqchimisiz</h3>
+            <form method="post">
+              {% csrf_token %}
+              <button type="submit">Delete</button>
+            </form>
+
+        </div>
+    </div>
+</div>
+
+{% endblock content %}
